@@ -1,0 +1,26 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: #333;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+.controls label {
+    margin: 0 10px;
+}
+
+#waveform {
+    margin-top: 20px;
+    background: #fff;
+    border: 1px solid #ccc;
+    height: 128px;
+}
